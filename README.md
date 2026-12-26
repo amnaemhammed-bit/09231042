@@ -1,6 +1,14 @@
 # CS453 - Individual AI Project
 
-Choose ONE: Campus Delivery Agent, After-Hours Cleaning Robot, or Library Retrieval Agent. Work independently for two weeks using Colab and your own private GitHub repository. Several students may choose the same story.
+Student Name: Amna Mohammed
+
+Student ID:09231042
+
+University: Misurata University
+
+Department: Computer Science
+
+Project: Library Retrieval Agent
 
 [Create your private project copy](https://github.com/AliElzaileek/cs453-ai-project-starter/generate)
 
